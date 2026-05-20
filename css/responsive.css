@@ -1,0 +1,35 @@
+/* RESPONSIVE / MOBILE FIRST */
+
+/* TABLET (768px and below) */
+@media (max-width: 768px) {
+    .section__title {
+        font-size: 32px;
+    }
+
+    .container {
+        padding: 0 var(--spacing-md);
+    }
+}
+
+/* MOBILE (480px and below) */
+@media (max-width: 480px) {
+    :root {
+        --spacing-2xl: 40px;
+        --spacing-xl: 24px;
+    }
+
+    .section__title {
+        font-size: 28px;
+        margin-bottom: var(--spacing-xl);
+    }
+
+    .btn {
+        padding: 12px 24px;
+        font-size: 14px;
+        width: 100%;
+    }
+
+    body {
+        font-size: 14px;
+    }
+}

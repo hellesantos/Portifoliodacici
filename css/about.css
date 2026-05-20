@@ -1,0 +1,91 @@
+/* ABOUT SECTION */
+.about {
+    padding: var(--spacing-2xl) 0;
+    background-color: var(--bg-light-mint);
+}
+
+.about__content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: var(--spacing-2xl);
+    margin-bottom: var(--spacing-2xl);
+    align-items: center;
+}
+
+.about__text p {
+    font-size: 18px;
+    line-height: 1.8;
+    color: var(--charcoal-dark);
+    margin: 0;
+}
+
+.about__image .placeholder-image {
+    height: 400px;
+}
+
+.about__subtitle {
+    font-size: 28px;
+    text-align: center;
+    margin-bottom: var(--spacing-xl);
+    color: var(--charcoal-dark);
+}
+
+/* SKILLS GRID */
+.skills-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: var(--spacing-lg);
+}
+
+.skill-item {
+    background-color: var(--bg-white);
+    padding: var(--spacing-lg);
+    border-radius: var(--radius-md);
+    border: 1px solid var(--mint-light);
+    text-align: center;
+    transition: var(--transition);
+}
+
+.skill-item:hover {
+    border-color: var(--mint-primary);
+    box-shadow: var(--shadow-lg);
+    transform: translateY(-4px);
+}
+
+.skill-icon {
+    font-size: 32px;
+    display: block;
+    margin-bottom: var(--spacing-md);
+}
+
+.skill-item span:last-child {
+    font-size: 14px;
+    font-weight: 500;
+    color: var(--charcoal-dark);
+    display: block;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+    .about__content {
+        grid-template-columns: 1fr;
+    }
+
+    .about__image .placeholder-image {
+        height: 300px;
+    }
+
+    .skills-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 480px) {
+    .skills-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .about__subtitle {
+        font-size: 24px;
+    }
+}

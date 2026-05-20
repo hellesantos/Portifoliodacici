@@ -1,0 +1,47 @@
+:root {
+    /* MINT COLOR PALETTE */
+    --mint-primary: #6FD9B8;
+    --mint-light: #D4F3EA;
+    --mint-dark: #2A9D7E;
+    --mint-very-light: #EBF8F5;
+
+    /* TEXT COLORS */
+    --charcoal-dark: #2C2C2C;
+    --charcoal-medium: #4A4A4A;
+    --white: #FFFFFF;
+    --light-gray: #F5F5F5;
+
+    /* BACKGROUND COLORS */
+    --bg-white: #FFFFFF;
+    --bg-off-white: #FAFAFA;
+    --bg-light-mint: #EBF8F5;
+
+    /* TYPOGRAPHY */
+    --font-headline: 'Inter', system-ui, -apple-system, sans-serif;
+    --font-body: 'Poppins', system-ui, -apple-system, sans-serif;
+    --font-accent: 'Outfit', 'Inter', system-ui, -apple-system, sans-serif;
+
+    /* SPACING */
+    --spacing-xs: 4px;
+    --spacing-sm: 8px;
+    --spacing-md: 16px;
+    --spacing-lg: 24px;
+    --spacing-xl: 32px;
+    --spacing-2xl: 60px;
+
+    /* BORDER RADIUS */
+    --radius-sm: 8px;
+    --radius-md: 12px;
+    --radius-full: 50%;
+
+    /* SHADOWS */
+    --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.08);
+    --shadow-md: 0 4px 16px rgba(0, 0, 0, 0.12);
+    --shadow-lg: 0 8px 20px rgba(111, 217, 184, 0.15);
+
+    /* TRANSITIONS */
+    --transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+
+    /* MAX WIDTH */
+    --max-width: 1200px;
+}

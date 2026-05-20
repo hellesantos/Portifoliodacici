@@ -1,0 +1,67 @@
+/* CTA SECTION */
+.cta {
+    background: linear-gradient(135deg, var(--mint-primary), var(--mint-dark));
+    padding: var(--spacing-2xl) 0;
+    text-align: center;
+}
+
+.cta__title {
+    font-size: 48px;
+    color: var(--white);
+    margin-bottom: var(--spacing-lg);
+}
+
+.cta__subtitle {
+    font-size: 20px;
+    color: rgba(255, 255, 255, 0.95);
+    margin-bottom: var(--spacing-2xl);
+}
+
+.cta .btn {
+    margin-bottom: var(--spacing-xl);
+}
+
+.cta__contact {
+    margin-top: var(--spacing-xl);
+}
+
+.cta__contact p {
+    color: var(--white);
+    margin-bottom: var(--spacing-md);
+    font-size: 16px;
+}
+
+.cta__contact ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: var(--spacing-lg);
+    flex-wrap: wrap;
+}
+
+.cta__contact li a {
+    color: var(--white);
+    font-weight: 600;
+    transition: var(--transition);
+    text-decoration: underline;
+}
+
+.cta__contact li a:hover {
+    opacity: 0.8;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+    .cta__title {
+        font-size: 32px;
+    }
+
+    .cta__subtitle {
+        font-size: 18px;
+    }
+
+    .cta__contact ul {
+        flex-direction: column;
+        gap: var(--spacing-md);
+    }
+}
